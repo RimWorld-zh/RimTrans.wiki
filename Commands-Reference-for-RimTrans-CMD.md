@@ -1,5 +1,3 @@
-# RimTrans CMD
-
 ![2016-10-29](https://cloud.githubusercontent.com/assets/10762097/19828012/4f11dc40-9ded-11e6-9a8e-207e6404217f.png)
 
 Commands:
