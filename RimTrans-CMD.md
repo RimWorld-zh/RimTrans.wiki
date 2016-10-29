@@ -93,7 +93,7 @@ Similar to trans command, to transform the mod by custom path.
 
 | Argument Name     | Purpose
 |:------------------|:------------------
-| /Mod              | Specify mod by mod name or workshop item ID.
+| /Mod-Path         | Specify mod by mod name or workshop item ID.
 | /Lang             | Specify local target language, to overwrite global target language.
 | /Output           | Specify custom output directory. It will ignore local or global target language.
 
